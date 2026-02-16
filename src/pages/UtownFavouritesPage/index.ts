@@ -1,0 +1,1 @@
+export { default as UtownFavouritesPage } from './ui/UtownFavouritesPage'

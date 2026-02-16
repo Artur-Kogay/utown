@@ -1,0 +1,50 @@
+.login {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &_content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 51px;
+    }
+
+    .logo {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .btn-recover-pass {
+        color: #6A6A6A;
+        font-size: 18px;
+        font-weight: 400;
+    }
+}
+
+
+@media screen and (min-width: 576px) {
+    .btn-back {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .login {
+        display: block;
+
+        &_content {
+            align-items: start;
+        }
+
+        .btn-back {
+            margin-top: 23px;
+        }
+
+        .btn-recover-pass {
+            align-self: center;
+        }
+    }
+}

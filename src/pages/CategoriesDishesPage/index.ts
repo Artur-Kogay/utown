@@ -1,0 +1,1 @@
+export { default as CategoriesDishesPage } from './ui/CategoriesDishesPage'

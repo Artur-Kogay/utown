@@ -1,0 +1,1 @@
+export { useUpdatePasswordMutation } from './updatePassword.api'

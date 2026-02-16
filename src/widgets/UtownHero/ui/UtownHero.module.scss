@@ -1,0 +1,31 @@
+.hero {
+    margin-top: 22px;
+    &_user {
+        font-weight: 500;
+        font-size: 20px;
+        padding-top: 20px;
+    }
+    &_content {
+        display: flex;
+        gap: 13px;
+        margin-top: 15px;
+        .shopping_btn {
+            display: flex;
+            align-items: start;
+            padding: 20px 16px;
+            background-color: #00164E;
+            border-radius: 15px;
+            font-weight: 500;
+            font-size: 18px;
+            color: white;
+            max-width: 148px;
+            text-align: start;
+            gap: 3px;
+            img {
+                width: 24px;
+                height: 24px;
+                transform: translateY(3px);
+            }
+        }
+    }
+}

@@ -1,0 +1,1 @@
+export { useLocationStyles } from './hooks/useLocationStyles';

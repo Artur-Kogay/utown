@@ -1,0 +1,1 @@
+export { useUserEditMutation } from './userEditInfo.api'

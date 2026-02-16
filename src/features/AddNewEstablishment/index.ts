@@ -1,0 +1,1 @@
+export { default as AddNewEstablishmentForm } from './ui/AddNewEstablishmentForm'

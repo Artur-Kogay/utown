@@ -1,0 +1,10 @@
+.edit-hours {
+    margin-top: 13px;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    height: 70vh;
+    &_title {
+        font-size: 30px;
+        font-weight: 500;
+    }
+}

@@ -1,0 +1,1 @@
+export { default as UtownEditUserInfoPage } from './ui/UtownEditUserInfoPage'

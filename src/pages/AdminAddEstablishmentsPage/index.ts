@@ -1,0 +1,1 @@
+export { default as AdminAddEstablishmentsPage } from './ui/AdminAddEstablishmentsPage'

@@ -1,0 +1,41 @@
+.header {
+    padding-top: 62px;
+
+    .header_content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+
+        .logo {
+            grid-column-start: 2;
+            grid-column-end: 3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-items: center;
+        }
+
+        .back-btn {
+            width: 26px;
+        }
+
+        .header_notifications {
+            grid-column-start: 3;
+            grid-column-end: 4;
+            display: flex;
+            justify-content: end;
+            align-items: center;
+            button {
+                width: 24px;
+                height: 24px;
+            }
+        }
+
+        .bell {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            
+        }
+    }
+}

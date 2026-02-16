@@ -1,0 +1,32 @@
+        .toolbar_tools {
+            width: 70%;
+            input {
+                height: 40px !important;
+
+            }
+        }
+        .toolbar_selects {
+            display: flex;
+            margin-top: 16px;
+            gap: 12px;
+            div {
+                div {
+                    width: 12px;
+                }
+            }
+        }
+
+        .btn {
+            display: flex;
+            height: 100%;
+            button {
+                align-self: end;
+                background-color: #414141;
+                border-radius: 4px;
+                color: white;
+                font-weight: 500;
+                font-size: 12px;
+                height: 2.5rem;
+                padding: 0 8px;
+                }
+        }

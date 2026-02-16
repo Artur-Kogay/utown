@@ -1,0 +1,22 @@
+.link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    span {
+        font-weight: 500;
+        font-size: 14px;
+        color: #8D8D8D;
+    }
+}
+
+.active {
+    stroke: #3971F5;
+    span {
+        color: #3971F5;
+    }
+    path {
+        stroke: #3971F5;
+    }
+}

@@ -1,0 +1,1 @@
+export { default as WorkingHoursSlider } from './ui/WorkingHoursSlider'

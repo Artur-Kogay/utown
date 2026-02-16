@@ -1,0 +1,77 @@
+.add__establishment {
+    margin-top: 23px;
+    &_form {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    &_content {
+        border: 1px solid #A2A2A2;
+        padding: 63px 56px 113px 56px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        border-radius: 12px;
+        .upload__photo {
+            background-color: #F5F5F5;
+            height: 205px;
+            label {
+                width: 40% !important;
+                height: 100% !important;
+                background-color: #ECECEC;
+                position: relative;
+                display: block;
+            }
+            span {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                z-index: 1;
+            }
+            input {
+                width: 100%;
+                height: 100%;
+                z-index: 3;
+            }
+        }
+        input {
+            height: 40px !important;
+            max-width: 400px !important;
+            border-radius: 4px;
+            border: 1px solid #98A2B3;
+        }
+
+        .textarea {
+            overflow: auto;
+            height: 155px !important;
+            padding: 8px 16px;
+        }
+        .form_address {
+            h2 {
+                font-size: 16px;
+                font-weight: 500;
+            }
+            & > div {
+                margin-top: 6px;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 25px;
+                & div:last-child {
+                    grid-column: 1 / 3;
+                }
+            }
+        }
+    }
+    .btns {
+        display: flex;
+        gap: 17px;
+        justify-content: center;
+        margin: 100px 0 135px 0;
+        .btn {
+            width: 211px;
+            padding: 16px 0;
+        }
+    }
+
+}

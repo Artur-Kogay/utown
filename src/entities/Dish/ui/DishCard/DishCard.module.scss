@@ -1,0 +1,71 @@
+.dish {
+    padding: 24px 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #F5F5F5;
+
+    &_content {
+        font-weight: 400;
+        font-size: 18px;
+
+        .dish_title {
+            font-weight: 500;
+            font-size: 18px;
+        }
+
+        .dish_desc {
+            margin-top: 4px;
+            color: #707173;
+        }
+
+        .dish_price {
+            color: #4496F7;
+            margin-top: 5px;
+        }
+    }
+
+    &_image {
+        margin-left: 30px;
+        height: 140px;
+        width: 140px;
+        justify-self: end;
+        position: relative;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        img {
+            position: absolute;
+            border-radius: 12px;
+            height: 100%;
+            width: 100%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 0;
+        }
+
+        button {
+            padding: 21px 23px;
+            border-radius: 10px;
+            background-color: white;
+            font-size: 18px;
+            font-weight: 400;
+            z-index: 1;
+        }
+    }
+
+    .switcher {
+        grid-column-start: 1;
+        grid-column-end: 3;
+        margin-top: 56px;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        font-weight: 400;
+        font-size: 16px;
+        color: black;
+    }
+}

@@ -1,0 +1,1 @@
+export { default as UnautorizedPage } from "./ui/UnautorizedPage";

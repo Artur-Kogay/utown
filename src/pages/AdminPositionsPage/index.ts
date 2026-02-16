@@ -1,0 +1,1 @@
+export { default as AdminPositionsPage } from './ui/AdminPositionsPage'

@@ -1,0 +1,1 @@
+export { default as UtownUpdatePasswordPage } from './ui/UtownUpdatePasswordPage'

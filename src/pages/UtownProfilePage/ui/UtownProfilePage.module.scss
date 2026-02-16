@@ -1,0 +1,47 @@
+.profile {
+    background-color: #323232;
+    min-height: 100vh;
+
+    main {
+        margin-top: 33px;
+
+        .fullName {
+            font-weight: 500;
+            font-size: 22px;
+            color: white;
+        }
+
+        .categories-list {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 27px;
+            gap: 5px;
+
+        }
+
+        nav {
+            margin-top: 42px;
+        }
+
+        button {
+            margin-top: 15px;
+        }
+    }
+
+}
+
+@media screen and (max-width: 470px) {
+    .categories-list {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+@media screen and (min-width: 470px) {
+    .categories-list {
+        a {
+            width: 110px;
+            height: 110px;
+        }
+    }
+}

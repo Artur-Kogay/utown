@@ -1,0 +1,1 @@
+export { useRegistrationMutation } from './registration.api'

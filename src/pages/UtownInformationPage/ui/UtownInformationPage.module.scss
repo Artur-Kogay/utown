@@ -1,0 +1,16 @@
+.information-page {
+    margin-top: 25px;
+    color: white;
+    .title {
+        font-size: 30px;
+        font-weight: 500;
+    }
+    
+    .links {
+        display: flex;
+        flex-direction: column;
+        gap: 17px;
+        padding-top: 30px;
+        align-items: start;
+    }
+}

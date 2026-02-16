@@ -1,0 +1,22 @@
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+
+    h2 {
+        color: #191D31;
+        font-weight: 500;
+        font-size: 18px;
+    }
+
+    label {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    button {
+        align-self: center;
+    }
+}

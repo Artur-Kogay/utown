@@ -1,0 +1,28 @@
+.auth-choice {
+    height: 100%;
+    background: linear-gradient(68.48deg, #5FD3F8 1.71%, rgba(52, 113, 245, 0.93) 52.35%, #E467F1 108.78%);
+    overflow: hidden;
+    &_content {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 2;
+    }
+
+    &_logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &_btns {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 15px;
+        margin-top: 280px;
+    }
+}

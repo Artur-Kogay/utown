@@ -1,0 +1,1 @@
+export { apiQuery } from './base.api'

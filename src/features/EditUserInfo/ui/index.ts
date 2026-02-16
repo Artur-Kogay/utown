@@ -1,0 +1,1 @@
+export { default as EditUserInfoForm } from './EditUserInfoForm/EditUserInfoForm'

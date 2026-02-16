@@ -1,0 +1,54 @@
+.weather-card {
+    background-color: #F5F5F5;
+    padding: 8px 8px 11px 21px;
+    flex: 1;
+    border-radius: 15px;
+    .title {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    &_content {
+        display: flex;
+        gap: 8px;
+    }
+
+    &_current-info {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        h2 {
+            font-size: 30px;
+            font-weight: 400;
+        }
+        h5 {
+            font-size: 12px;
+            font-weight: 400;
+        }
+    }
+
+    &_temperature {
+        display: flex;
+        flex-direction: column;
+        & > img {
+            width: 20px;
+            height: 20px;
+            transform: translateY(5px);
+        }
+    }
+
+    &_temperature-content {
+        display: flex;
+        gap: 12px;
+        margin-top: auto;
+        div {
+            display: flex;
+            gap: 1px;
+            font-size: 12px;
+            font-weight: 400;
+        }
+    }
+}

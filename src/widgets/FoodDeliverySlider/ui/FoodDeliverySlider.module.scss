@@ -1,0 +1,33 @@
+.food-delivery {
+    padding-left: 16px;
+    margin-top: 37px;
+    &_header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 16px;
+        margin-bottom: 15px;
+        h2 {
+            font-size: 20px;
+            font-weight: 500;
+        }
+        button {
+            background-color: #D1CAFF;
+            color: #897DD3;
+            font-size: 16px;
+            font-weight: 400;
+            padding: 8px 20px;
+            border-radius: 10px;
+        }
+    }
+    &-slider {
+    height: 300px !important;
+    width: 100% !important;
+    &_slide {
+        height: 200px !important;
+        border-radius: 20px;
+    }
+}
+
+}
+

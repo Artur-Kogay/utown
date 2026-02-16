@@ -1,0 +1,49 @@
+.working-hours-slider {
+    width: 100% !important;
+    &_slide {
+        h2 {
+            font-weight: 400;
+            font-size: 16px;
+        }
+        div {
+            margin-top: 7px;
+            background-color: #F5F5F5;
+            border-radius: 10px;
+            padding: 14px 23px 14px 21px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            span {
+                font-size: 16px;
+                font-weight: 400;
+                color: #6C6C6C;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .working-hours-slider {
+        &_slide {
+        div {
+            padding: 11px !important;
+        }
+        }
+    }
+}
+
+
+@media screen and (max-width: 400px) {
+    .working-hours-slider {
+        &_slide {
+        div {
+            padding: 8px !important;
+        }
+        }
+    }
+}
+
+
+
+
+

@@ -1,0 +1,16 @@
+.edit-hours-form {
+        margin-top: 24px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 19px;
+        button {
+            height: 64px;
+            margin-top: auto;
+        }
+    }
+    .switcher {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 59px;
+    }

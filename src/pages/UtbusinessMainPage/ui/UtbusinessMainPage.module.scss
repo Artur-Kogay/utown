@@ -1,0 +1,55 @@
+.main-page {
+    margin-top: 20px;
+    &_content {
+        .title {
+            font-weight: 500;
+            font-size: 25px;
+        }
+        .suspend {
+            margin-top: 18px;
+            background-color: #132342;
+            border-radius: 15px;
+            padding: 27px 22px 31px 29px;
+            color: white;
+            display: flex;
+            h2 {
+                font-weight: 500;
+                font-size: 18px;
+            }
+            p {
+                font-weight: 400;
+                font-size: 16px;
+                color: #A7A7A7;
+                margin-top: 10px;
+            }
+            &_switch {
+                align-self: center;
+            }
+        }
+        .navigation {
+            margin-top: 31px;
+            margin-bottom: 18px;
+            &_title {
+                font-weight: 500;
+                font-size: 20px;
+            }
+            &_links {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 4px;
+                margin-top: 18px;
+            }
+        }
+        .working-hours {
+            margin-top: 31px;
+            &_title {
+                margin-bottom: 18px;
+                font-weight: 500;
+                font-size: 18px;
+            }
+            button {
+                margin: 24px 0;
+            }
+        }
+    }
+}

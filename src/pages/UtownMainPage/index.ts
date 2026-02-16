@@ -1,0 +1,1 @@
+export { default as UtownMainPage } from './ui/UtownMainPage'

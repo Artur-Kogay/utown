@@ -1,0 +1,19 @@
+.main {
+    margin-top: 13px;
+
+    .title {
+        font-weight: 500;
+        font-size: 30px;
+    }
+
+    .links {
+        margin-top: 63px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        color: black;
+        font-weight: 400;
+        font-size: 18px;
+    }
+
+}

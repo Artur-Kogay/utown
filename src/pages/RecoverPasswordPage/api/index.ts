@@ -1,0 +1,1 @@
+export { useRecoverPasswordMutation } from './recoverPassword.api'

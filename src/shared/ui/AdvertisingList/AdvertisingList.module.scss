@@ -1,0 +1,24 @@
+.marquee {
+    width: 100%;
+    overflow-x: hidden !important;
+    margin-top: 34px;
+
+    &_container {
+        display: flex;
+        width: max-content;
+        animation: scroll 16s linear infinite;
+        & > div {
+            margin-right: 10px;
+        }
+    }
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}

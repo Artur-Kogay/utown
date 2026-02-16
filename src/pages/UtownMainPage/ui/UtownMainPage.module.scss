@@ -1,0 +1,18 @@
+.main {
+    width: 100%;
+    padding-bottom: 16px;
+
+    .main_content {
+        background-color: white;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        width: 100%;
+
+        .categories-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4px;
+            margin-top: 34px;
+        }
+    }
+}

@@ -1,0 +1,1 @@
+export { default as UtownHero } from './ui/UtownHero'

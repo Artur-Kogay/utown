@@ -1,0 +1,1 @@
+export { default as EditWorkingHoursPage } from './ui/EditWorkingHoursPage'

@@ -1,0 +1,23 @@
+.utbusiness-header {
+    padding: 62px 0 11px 0;
+    border-bottom: 1px solid #ECECEC;
+
+    .utbusiness-header_content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+
+        .logo {
+            grid-column-start: 2;
+            grid-column-end: 3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-items: center;
+        }
+
+        .back-btn {
+            width: 26px;
+        }
+    }
+}

@@ -1,0 +1,25 @@
+.splash {
+    height: 100vh;
+    background: linear-gradient(68.48deg, #5FD3F8 1.71%, rgba(52, 113, 245, 0.93) 52.35%, #E467F1 108.78%);
+    position: relative;
+    .vector {
+        position: absolute;
+        z-index: 1;
+    }
+    .vector--top {
+        right: 0;
+        top: 0;
+    }
+    .vector--bottom {
+        right: 0;
+        bottom: 0;
+    }
+    .vector--middle {
+        left: 0;
+        bottom: 72px;
+    }
+}
+
+.splash-dark {
+    background: linear-gradient(68.48deg, #155C73 1.71%, rgba(24, 20, 64, 0.93) 52.35%, #360606 108.78%);
+}

@@ -1,0 +1,52 @@
+.account-settings {
+    height: 70vh;
+    padding: 25px 16px 0 16px;
+    &_content {
+        display: grid;
+        grid-template-rows: auto auto 1fr;
+        color: white;
+        height: 100%;
+        h1 {
+            font-weight: 500;
+            font-size: 30px;
+        }
+        .user-info {
+            margin-top: 54px;
+            display: flex;
+            gap: 25px;
+            font-weight: 500;
+            font-size: 24px;
+            align-items: center;
+            div {
+                width: 80px;
+                height: 80px;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: #FFFFFF;
+            }
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            padding-top: 30px;
+            align-items: start;
+            .link {
+                font-weight: 400;
+                width: 100%;
+                font-size: 18px;
+                display: flex;
+                justify-content: space-between;
+            }
+        }
+
+        .delete-btn {
+            color: #FF5959;
+            font-size: 18px;
+            font-weight: 400;       
+            margin-top: 30px;
+        }
+    }
+}

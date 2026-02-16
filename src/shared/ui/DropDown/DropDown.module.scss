@@ -1,0 +1,51 @@
+.drop__down {
+    color: #101828;
+
+    button {
+        font-weight: 700;
+        font-size: 16px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+
+        .arrow {
+            transform: rotate(-90deg);
+            transition: 0.3s;
+        }
+    }
+
+    .collapse {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+
+        a {
+            font-weight: 400;
+            font-size: 16px;
+            padding: 8px 16px;
+            display: block;
+        }
+
+        a:hover {
+            background-color: #F0F5FF;
+        }
+
+        .sub__btn {
+            font-weight: 400;
+            font-size: 16px;
+            padding: 8px 16px;
+        }
+
+        a:first-child {
+            margin-top: 8px;
+        }
+
+        .active__link {
+            background-color: #F0F5FF;
+        }
+    }
+}
+
+.active__arrow {
+    transform: rotate(0deg) !important;
+}

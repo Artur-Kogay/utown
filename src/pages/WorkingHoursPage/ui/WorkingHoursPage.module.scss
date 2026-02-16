@@ -1,0 +1,29 @@
+.working-hours {
+    margin-top: 13px;
+
+    h1 {
+        font-size: 30px;
+        font-weight: 500;
+    }
+}
+
+.day-list {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 17px;
+
+    &_element {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        font-weight: 400;
+        font-size: 18px;
+
+        & span:last-child {
+            color: #838383;
+            font-size: 14px;
+        }
+    }
+}

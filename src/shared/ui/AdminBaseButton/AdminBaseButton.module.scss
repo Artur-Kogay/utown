@@ -1,0 +1,42 @@
+.btn {
+    border-radius: 4px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    transition: 0.2s;
+}
+
+.btn--black {
+    background-color: #171717;
+    color: white;
+    &:disabled {
+        cursor: not-allowed;
+        opacity: 0.6; 
+    }
+}
+
+.btn--default {
+    background-color: #F5F5F5;
+    color: black;
+    &:disabled {
+        cursor: not-allowed; 
+        opacity: 0.6; 
+    }
+}
+
+.btn--black:hover {
+    background-color: #F5F5F5;
+}
+
+.btn--default:hover {
+    background-color: #171717;
+    color: white;
+}
+
+
+@media screen and (max-width: 576px) {
+    .btn {
+        width: 100%;
+        max-width: none;
+    }
+}
